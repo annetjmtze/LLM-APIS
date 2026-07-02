@@ -1,0 +1,5 @@
+# REFLEXIÓN DEL PROGRAMA
+**¿CÓMO PODRÍA UTILIZARSE?**
+En Dr. Ahorro, un modelo de lenguaje puede utilizarse para normalizar los nombres de medicamentos, el modelo puede identificar que el principio activo del medicamento y convertir automáticamente la búsqueda al nombre genérico. De esta manera se evita tener registros duplicados y se mejora la precisión de las búsquedas. 
+
+Además, el modelo puede distinguir cuando dos medicamentos no son exactamente iguales. Por ejemplo, "Advil" corresponde a una marca comercial de ibuprofeno, mientras que "Ibuprofeno 400 mg" hace referencia a una presentación específica y "Ibuprofeno Gel" es una formulación tópica con un uso diferente. Esta clasificación inteligente permite que Dr. Ahorro muestre resultados más precisos y recomendaciones adecuadas para cada búsqueda del usuario.

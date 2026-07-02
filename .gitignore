@@ -1,0 +1,10 @@
+# Archivo de variables de entorno - ¡NO SUBIR A GITHUB!
+.env
+
+# Carpetas de entorno virtual
+.venv/
+venv/
+
+# Archivos y carpetas generados por Python
+__pycache__/
+*.pyc
